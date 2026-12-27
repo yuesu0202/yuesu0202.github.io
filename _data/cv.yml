@@ -1,16 +1,16 @@
 cv:
   name: Yue Su
-  label: M.S. AI Engineering
+  label: Applied AI Engineer
   email: yuesu4@gmail.com
   location: Pittsburgh, PA
   image: ""
-  summary: Builds agentic and multi-agent LLM systems — tool-using agents, coding-agent harnesses, agent tracing, and evaluation.
+  summary: Builds LLM agents and does ML research on improving agent capabilities — agent memory, agent tracing, and few-shot transfer learning (ICLR 2027).
 
   social_networks:
     - network: GitHub
       username: yuesu0202
-    # - network: LinkedIn
-    #   username: # TODO: your LinkedIn handle
+    - network: LinkedIn
+      username: yuesucmu
 
   sections:
     Education:
@@ -75,7 +75,7 @@ cv:
         highlights:
           - "<strong>AI Agent for Scientific Exploration</strong> — built a scientific exploration agent that analyzes 1,000+ research papers to generate evidence-backed hypotheses, integrating semantic retrieval, multi-step reasoning, self-critique, human feedback, and Google Scholar search, reducing prior-work overlap and weakly supported hypotheses by 40%."
           - "<strong>Distributed Fault-Tolerant System</strong> — designed a distributed fault-tolerant system with active/passive replication, Redis deduplication, and heartbeat-driven failover, detecting failures within 1s and auto-recovering within 3s without message loss."
-          - "<strong>Meta-Learning vs. Finetuning on Protein Mutation Sequences</strong> — developed a PyTorch MAML framework for multi-task protein mutation sequence prediction with 16-shot adaptation and modular training across datasets, achieving 46% lower MSE, 10% higher accuracy, and 73% lower training time than finetuning baselines."
+          - "<strong>Meta-Learning for Protein Mutation Prediction (ICLR 2027)</strong> — applied MAML to transformers so models adapt to new mutation assays from few labeled examples, with a separator-token mutation encoding; achieved 29% better accuracy with 65% less training time on functional fitness, and 94% better accuracy with 55% less training time on solubility, versus fine-tuning."
           - "<strong>Generative AI-Powered Document Automation</strong> — built an end-to-end platform converting PDFs into structured slides and narrated videos, with Python REST APIs, a React frontend for upload and status tracking, and AWS Lambda/EC2/S3/SQS orchestration, cutting processing to under 5 minutes per document and compute cost by 35%."
 
       - company: Illinois Geometry Lab

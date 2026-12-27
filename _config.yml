@@ -8,12 +8,12 @@ middle_name:
 last_name: Su
 contact_note:
 description: >-
-  Yue Su builds agentic and multi-agent LLM systems: tool-using agents over knowledge graphs,
-  coding-agent harnesses, agent tracing, and agent evaluation. M.S. in AI Engineering at Carnegie Mellon.
+  Yue Su is an applied AI engineer who builds LLM agents and does ML research on agent memory, agent tracing,
+  and few-shot transfer learning (ICLR 2027). M.S. in AI Engineering, Carnegie Mellon.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: Yue Su, LLM agents, agent infrastructure, knowledge graph, RAG, MCP, agent tracing, cost-aware agents, post-training, machine learning engineer, Carnegie Mellon
+keywords: Yue Su, LLM agents, agent infrastructure, knowledge graph, RAG, MCP, agent tracing, cost-aware agents, meta-learning, few-shot learning, ICLR, applied AI engineer, machine learning engineer, Carnegie Mellon
 lang: en
 icon: # leave blank for default
 

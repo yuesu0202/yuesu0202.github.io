@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Building agentic and multi-agent systems, and the tracing and evaluation that make them trustworthy
+subtitle: Applied AI engineer building LLM agents, with ML research on making them more capable
 
 profile:
   align: right
@@ -15,9 +15,9 @@ selected_papers: true
 social: false
 
 announcements:
-  enabled: false
+  enabled: true
   scrollable: true
-  limit: 20
+  limit: 5
 
 latest_posts:
   enabled: false
@@ -58,19 +58,23 @@ latest_posts:
   }
 </style>
 
-I build agentic AI systems: LLM agents that use tools, act over real knowledge, run across many coding-agent harnesses, and leave traces you can debug and price. I hold an M.S. in Artificial Intelligence Engineering from **Carnegie Mellon University** and studied Mathematics and Statistics at **UIUC**.
+I build LLM agents and do ML research on improving agent capabilities. I hold an M.S. in Artificial Intelligence Engineering from **Carnegie Mellon University** and studied Mathematics and Statistics at **UIUC**.
 
-Most recently I was an AI Engineer at [Epsilla (YC S23)](https://www.epsilla.com){:.hl}, building agent products and infrastructure, and an AI Specialist at Handshake AI, evaluating frontier coding agents.
+Most recently I was an AI Engineer at [Epsilla (YC S23)](https://www.epsilla.com){:.hl}, where I shipped Gene Quest and contributed to open-source agent infrastructure, and an AI Specialist at Handshake AI, evaluating frontier coding agents. My research covers agent memory, agent workflow tracing, and few-shot transfer learning for protein mutation prediction, with a main-conference paper at **ICLR 2027**.
 
-- **Tool-using agents over knowledge** - Gene Quest, a gene research agent running on the Claude Code harness. It reaches a 3.3M+ article PubMed knowledge graph through MCP servers with 7 retrieval tools, and a review loop checks every citation against the graph before a researcher sees the answer.
-- **Routing across coding agents** - [HarnessRouter](https://www.harnessrouter.ai){:.hl}, an open-source router that puts 30 coding-agent harnesses behind one API. I moved the DeepSeek Harness onto the shared relay that keeps provider keys out of the agent, and fixed self-hosted model failures.
+**I am looking for full-time applied AI, ML engineering, and agent engineering roles**, and I am open to relocating.
+
+- **Tool-using agents over knowledge** - [Gene Quest](https://genequest.harnessrouter.ai/){:.hl}, a gene research agent used by Stanford researchers. It reaches a 3.3M+ article PubMed knowledge graph through MCP servers with 7 retrieval tools, and a review loop checks every citation against the graph before a researcher sees the answer. I met the researchers weekly and built features from their requests.
+- **Routing across coding agents** - [HarnessRouter](https://www.harnessrouter.ai){:.hl}, an open-source router that puts 30 coding-agent harnesses behind one API. I moved the DeepSeek harness onto the shared relay that keeps provider keys out of the agent, and fixed self-hosted model failures.
 - **Tracing multi-agent runs** - [ClawTrace](https://github.com/epsilla-cloud/clawtrace){:.hl}, an open-source platform that attributes cost and tokens to every LLM call, tool call, and sub-agent in a run, diagnoses expensive or failing runs, and distills traces into reusable agent skills.
 - **Evaluating agent behavior** - long-horizon evaluations and red-teaming of frontier coding agents at Handshake AI, and [diagnosing retrieval vs. utilization bottlenecks](https://arxiv.org/abs/2603.02473){:.hl} in agent memory.
+- **Learning from few examples** - [few-shot transfer learning across mutation assays](https://arxiv.org/abs/2510.20943){:.hl} (ICLR 2027): meta-learning on transformers so protein mutation models adapt to a new assay from a few labeled examples, with better accuracy and less training time than fine-tuning.
 
 <div style="display:flex; flex-wrap:wrap; gap:0.6rem 1.4rem; margin-top:0.5rem; font-size:1rem;">
   <a href="mailto:yuesu4@gmail.com" style="display:flex; align-items:center; gap:0.4rem; text-decoration:none; opacity:0.8;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'"><i class="fa-solid fa-envelope"></i> Email</a>
   <a href="https://github.com/yuesu0202" target="_blank" style="display:flex; align-items:center; gap:0.4rem; text-decoration:none; opacity:0.8;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'"><i class="fa-brands fa-github"></i> GitHub</a>
   <a href="https://www.linkedin.com/in/yuesucmu/" target="_blank" style="display:flex; align-items:center; gap:0.4rem; text-decoration:none; opacity:0.8;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+  <a href="https://scholar.google.com/citations?user=VUctrQwAAAAJ" target="_blank" style="display:flex; align-items:center; gap:0.4rem; text-decoration:none; opacity:0.8;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'"><i class="ai ai-google-scholar"></i> Google Scholar</a>
   <a href="/assets/pdf/YueSu_Resume.pdf" target="_blank" style="display:flex; align-items:center; gap:0.4rem; text-decoration:none; opacity:0.8;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'"><i class="fa-solid fa-file-pdf"></i> Resume</a>
 </div>
 
@@ -86,7 +90,7 @@ Most recently I was an AI Engineer at [Epsilla (YC S23)](https://www.epsilla.com
     "url": "https://yuesu0202.github.io",
     "email": "mailto:yuesu4@gmail.com",
     "jobTitle": "AI Engineer",
-    "description": "AI engineer building agentic and multi-agent LLM systems: tool-using agents, coding-agent harnesses, agent tracing, and agent evaluation.",
+    "description": "Applied AI engineer building LLM agents, with ML research on agent memory, agent tracing, and few-shot transfer learning (ICLR 2027).",
     "knowsAbout": [
       "LLM agents",
       "Agentic AI",
@@ -98,6 +102,8 @@ Most recently I was an AI Engineer at [Epsilla (YC S23)](https://www.epsilla.com
       "Model Context Protocol (MCP)",
       "Agent tracing",
       "Agent evaluation",
+      "Meta-learning",
+      "Few-shot learning",
       "Model fine-tuning",
       "LoRA",
       "Reinforcement learning",
@@ -120,7 +126,9 @@ Most recently I was an AI Engineer at [Epsilla (YC S23)](https://www.epsilla.com
       }
     ],
     "sameAs": [
-      "https://github.com/yuesu0202"
+      "https://github.com/yuesu0202",
+      "https://www.linkedin.com/in/yuesucmu/",
+      "https://scholar.google.com/citations?user=VUctrQwAAAAJ"
     ]
   }
 </script>
