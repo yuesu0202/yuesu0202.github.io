@@ -60,10 +60,7 @@ cv:
         end_date: 2024-08
         summary: Internship
         highlights:
-          - "Built a scalable Python microservice for batch PDF processing in production, handling ingestion, processing, and delivery through an API and parallelizing work at the page level so large documents process independently and failures stay isolated."
-          - "Designed the pipeline to be layout-aware rather than OCR-only: PyMuPDF parses text, images, and layout from each PDF while a Detectron2 model detects document structure — titles, paragraphs, tables, and figures — and OCR runs selectively where no text is recoverable, improving extraction accuracy 22% over text-only parsing."
-          - "Fused extracted text with detected structure into a machine-readable document representation of typed blocks with coordinates and text, so downstream search, extraction, and analysis work from structured JSON, and surfaced the same structure as tables and highlighted document views for review."
-          - "Containerized the services with Docker and deployed on Kubernetes with horizontal scaling and rolling updates, reducing end-to-end latency 40% with zero-downtime releases."
+          - "Built a Python microservice that turned 200K+ PDF pages a day into structured data, processing each page as an independent unit with its own retries. Parsed text and layout with PyMuPDF and detected document structure with Detectron2, improving extraction accuracy 22%. Deployed with Docker and Kubernetes."
 
     Research:
       - company: Mechanical and AI Lab, Carnegie Mellon University
@@ -75,7 +72,7 @@ cv:
         highlights:
           - "<strong>AI Agent for Scientific Exploration</strong> — built a scientific exploration agent that analyzes 1,000+ research papers to generate evidence-backed hypotheses, integrating semantic retrieval, multi-step reasoning, self-critique, human feedback, and Google Scholar search, reducing prior-work overlap and weakly supported hypotheses by 40%."
           - "<strong>Distributed Fault-Tolerant System</strong> — designed a distributed fault-tolerant system with active/passive replication, Redis deduplication, and heartbeat-driven failover, detecting failures within 1s and auto-recovering within 3s without message loss."
-          - "<strong>Meta-Learning for Protein Mutation Prediction (ICLR 2027)</strong> — applied MAML to transformers so models adapt to new mutation assays from few labeled examples, with a separator-token mutation encoding; achieved 29% better accuracy with 65% less training time on functional fitness, and 94% better accuracy with 55% less training time on solubility, versus fine-tuning."
+          - "<strong>Few-Shot Transfer Learning for Protein Mutations (ICLR 2027)</strong> — studied when older mutation data helps predict a new protein from only 200 labels, using a small predictor on frozen ProtBERT features with positive and negative controls. Showed that transfer and meta-learning did not beat training on the new protein alone across 63 held-out proteins (rank correlation 0.327 and -0.005 vs 0.347), and that apparent gains came from mutants already present in the older data."
           - "<strong>Generative AI-Powered Document Automation</strong> — built an end-to-end platform converting PDFs into structured slides and narrated videos, with Python REST APIs, a React frontend for upload and status tracking, and AWS Lambda/EC2/S3/SQS orchestration, cutting processing to under 5 minutes per document and compute cost by 35%."
 
       - company: Illinois Geometry Lab
